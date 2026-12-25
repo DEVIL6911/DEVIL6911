@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="235" viewBox="0 0 900 235">
+  <defs>
+    <pattern id="grid-sm3" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M 18 0 L 0 0 0 18" fill="none" stroke="#1e4976" stroke-width="0.6" opacity="0.5" />
+    </pattern>
+    <pattern id="grid-lg3" width="90" height="90" patternUnits="userSpaceOnUse">
+      <rect width="90" height="90" fill="url(#grid-sm3)" />
+      <path d="M 90 0 L 0 0 0 90" fill="none" stroke="#2d6cb4" stroke-width="1" opacity="0.6" />
+    </pattern>
+  </defs>
+  <rect width="900" height="235" fill="#0a1f3d" />
+  <rect width="900" height="235" fill="url(#grid-lg3)" />
+  <rect x="12" y="12" width="876" height="211" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.7" />
+  <path d="M12 24 H32 M22 14 V34 M868 24 H888 M878 14 V34 M12 211 H32 M22 201 V221 M868 211 H888 M878 201 V221" stroke="#7dd3fc" stroke-width="1.2" opacity="0.8" />
+  <text x="36" y="34" fill="#7dd3fc" font-family="monospace" font-size="11" letter-spacing="1.5">DWG NO. SEC-03 · BLUEPRINT INDEX // FEATURED PROJECTS</text>
+  <text x="864" y="34" fill="#7dd3fc" font-family="monospace" font-size="11" text-anchor="end">3 MODULES</text>
+  <line x1="36" y1="44" x2="864" y2="44" stroke="#38bdf8" stroke-width="0.8" opacity="0.5" />
+  
+  <rect x="36" y="62" width="262" height="142" fill="#0d2a52" stroke="#38bdf8" stroke-width="1" />
+  <text x="52" y="84" fill="#38bdf8" font-family="monospace" font-size="10.5">P-01 · PRODUCTION</text>
+  <text x="52" y="108" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">FPI Software</text>
+  <text x="52" y="132" fill="#cbd5e1" font-family="sans-serif" font-size="12">Backend &amp; AI for live faculty</text>
+  <text x="52" y="148" fill="#cbd5e1" font-family="sans-serif" font-size="12">publication platform with PDF &amp;</text>
+  <text x="52" y="164" fill="#cbd5e1" font-family="sans-serif" font-size="12">Excel reports (2-person team).</text>
+  <text x="52" y="188" fill="#7dd3fc" font-family="monospace" font-size="11">FastAPI · OAuth · Linux</text>
+  
+  <rect x="319" y="62" width="262" height="142" fill="#0d2a52" stroke="#38bdf8" stroke-width="1" />
+  <text x="335" y="84" fill="#38bdf8" font-family="monospace" font-size="10.5">P-02 · PRODUCTION</text>
+  <text x="335" y="108" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">MITS Admission Portal</text>
+  <text x="335" y="132" fill="#cbd5e1" font-family="sans-serif" font-size="12">Backend &amp; AI for online</text>
+  <text x="335" y="148" fill="#cbd5e1" font-family="sans-serif" font-size="12">admissions, doc verification &amp;</text>
+  <text x="335" y="164" fill="#cbd5e1" font-family="sans-serif" font-size="12">eligibility (2-person team).</text>
+  <text x="335" y="188" fill="#7dd3fc" font-family="monospace" font-size="11">FastAPI · OAuth · Linux</text>
+  
+  <rect x="602" y="62" width="262" height="142" fill="#0d2a52" stroke="#38bdf8" stroke-width="1" />
+  <text x="618" y="84" fill="#38bdf8" font-family="monospace" font-size="10.5">P-03 · GEN-AI TOOL</text>
+  <text x="618" y="108" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="700">AI Web Scraper</text>
+  <text x="618" y="132" fill="#cbd5e1" font-family="sans-serif" font-size="12">Extracts and summarizes web</text>
+  <text x="618" y="148" fill="#cbd5e1" font-family="sans-serif" font-size="12">content with cloud or on-device</text>
+  <text x="618" y="164" fill="#cbd5e1" font-family="sans-serif" font-size="12">LLMs dynamically.</text>
+  <text x="618" y="188" fill="#7dd3fc" font-family="monospace" font-size="11">Streamlit · Selenium · Gemini · Ollama</text>
+</svg>

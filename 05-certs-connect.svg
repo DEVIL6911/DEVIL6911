@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="175" viewBox="0 0 900 175">
+  <defs>
+    <pattern id="grid-sm5" width="18" height="18" patternUnits="userSpaceOnUse">
+      <path d="M 18 0 L 0 0 0 18" fill="none" stroke="#1e4976" stroke-width="0.6" opacity="0.5" />
+    </pattern>
+    <pattern id="grid-lg5" width="90" height="90" patternUnits="userSpaceOnUse">
+      <rect width="90" height="90" fill="url(#grid-sm5)" />
+      <path d="M 90 0 L 0 0 0 90" fill="none" stroke="#2d6cb4" stroke-width="1" opacity="0.6" />
+    </pattern>
+  </defs>
+  <rect width="900" height="175" fill="#0a1f3d" />
+  <rect width="900" height="175" fill="url(#grid-lg5)" />
+  <rect x="12" y="12" width="876" height="151" fill="none" stroke="#38bdf8" stroke-width="1.2" opacity="0.7" />
+  <path d="M12 24 H32 M22 14 V34 M868 24 H888 M878 14 V34 M12 151 H32 M22 141 V161 M868 151 H888 M878 141 V161" stroke="#7dd3fc" stroke-width="1.2" opacity="0.8" />
+  <text x="36" y="34" fill="#7dd3fc" font-family="monospace" font-size="11" letter-spacing="1.5">DWG NO. SEC-05 · VERIFICATIONS // CERTIFICATIONS</text>
+  <text x="864" y="34" fill="#7dd3fc" font-family="monospace" font-size="11" text-anchor="end">VERIFIED</text>
+  <line x1="36" y1="44" x2="864" y2="44" stroke="#38bdf8" stroke-width="0.8" opacity="0.5" />
+  <rect x="36" y="60" width="400" height="74" fill="#0d2a52" stroke="#38bdf8" stroke-width="1" />
+  <text x="54" y="84" fill="#38bdf8" font-family="monospace" font-size="10.5">CERT-01 · VERIFIED</text>
+  <text x="54" y="108" fill="#ffffff" font-family="sans-serif" font-size="13.5" font-weight="700">Become Production Ready FastAPI with</text>
+  <text x="54" y="124" fill="#ffffff" font-family="sans-serif" font-size="13.5" font-weight="700">GenAI and AgenticAI</text>
+
+  <rect x="464" y="60" width="400" height="74" fill="#0d2a52" stroke="#38bdf8" stroke-width="1" />
+  <text x="482" y="84" fill="#38bdf8" font-family="monospace" font-size="10.5">CERT-02 · VERIFIED</text>
+  <text x="482" y="114" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="700">The Ultimate Job Ready Data Science Course</text>
+</svg>
